@@ -1,0 +1,6 @@
+nibabel
+numpy
+scipy
+torch
+segmentation-models-pytorch
+matplotlib
