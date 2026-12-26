@@ -1,0 +1,4 @@
+Images et masques dérivés du Medical Segmentation Decathlon, Task05_Prostate (Radboud University, Nijmegen Medical Centre).
+Source : http://medicaldecathlon.com/
+Licence : CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/
+Modifications : rééchantillonnage à 0,625 mm, recadrage, conversion en images 8 bits ; masques *_pred ajoutés.

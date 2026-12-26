@@ -1,0 +1,9 @@
+{
+ "carte": "Tesla T4",
+ "torch": "2.14.1+cu130",
+ "smp": "0.6.0",
+ "numpy": "2.4.6",
+ "epoques": 60,
+ "cuda": "13.0",
+ "empreinte": "3c4c09a79fe96cb2fb03afec3aa82ef9"
+}

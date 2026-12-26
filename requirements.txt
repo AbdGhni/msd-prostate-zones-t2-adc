@@ -4,3 +4,4 @@ scipy
 torch
 segmentation-models-pytorch
 matplotlib
+pillow

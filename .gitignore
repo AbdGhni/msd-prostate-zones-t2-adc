@@ -1,4 +1,4 @@
 donnees/
-predictions/
 __pycache__/
 *.pt
+/predictions/

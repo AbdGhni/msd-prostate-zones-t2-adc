@@ -1,0 +1,86 @@
+[
+ {
+  "rang": 5,
+  "patient": "16",
+  "coupe": 12,
+  "coupes": 20,
+  "volume_ml": 315.4,
+  "t2": {
+   "dice_glande": 0.8977,
+   "dice_glande_coupe": 0.9179,
+   "dice_moyen": 0.668,
+   "dice_pz": 0.4358,
+   "dice_tz": 0.9002,
+   "dice_moyen_3_graines": 0.6864
+  },
+  "t2adc": {
+   "dice_glande": 0.9102,
+   "dice_glande_coupe": 0.9369,
+   "dice_moyen": 0.6632,
+   "dice_pz": 0.4095,
+   "dice_tz": 0.9169,
+   "dice_moyen_3_graines": 0.7261
+  }
+ },
+ {
+  "rang": 50,
+  "patient": "42",
+  "coupe": 10,
+  "coupes": 22,
+  "volume_ml": 89.3,
+  "t2": {
+   "dice_glande": 0.9007,
+   "dice_glande_coupe": 0.956,
+   "dice_moyen": 0.7877,
+   "dice_pz": 0.6758,
+   "dice_tz": 0.8996,
+   "dice_moyen_3_graines": 0.79
+  },
+  "t2adc": {
+   "dice_glande": 0.9081,
+   "dice_glande_coupe": 0.9517,
+   "dice_moyen": 0.7634,
+   "dice_pz": 0.6185,
+   "dice_tz": 0.9083,
+   "dice_moyen_3_graines": 0.7781
+  }
+ },
+ {
+  "rang": 95,
+  "patient": "01",
+  "coupe": 12,
+  "coupes": 20,
+  "volume_ml": 71.2,
+  "t2": {
+   "dice_glande": 0.9315,
+   "dice_glande_coupe": 0.9804,
+   "dice_moyen": 0.8625,
+   "dice_pz": 0.8216,
+   "dice_tz": 0.9034,
+   "dice_moyen_3_graines": 0.8575
+  },
+  "t2adc": {
+   "dice_glande": 0.942,
+   "dice_glande_coupe": 0.9694,
+   "dice_moyen": 0.8627,
+   "dice_pz": 0.8172,
+   "dice_tz": 0.9082,
+   "dice_moyen_3_graines": 0.8622
+  }
+ },
+ {
+  "rang": "ecarte",
+  "patient": "18",
+  "coupe": 9,
+  "coupes": 18,
+  "volume_ml": 101.5,
+  "t2": {
+   "dice_glande": 0.9236,
+   "dice_glande_coupe": 0.9446
+  },
+  "t2adc": {
+   "dice_glande": 0.9182,
+   "dice_glande_coupe": 0.9376
+  }
+ }
+]
